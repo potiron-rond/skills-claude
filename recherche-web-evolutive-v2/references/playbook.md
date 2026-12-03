@@ -26,6 +26,14 @@ atteint le plafond, on consolide plutôt que d'empiler.
 - **Santé mondiale / épidémies / pandémie** → source primaire : **OMS**, avec ses
   relais officiels (ONU Info en français, OPS/PAHO au niveau régional). Recouper
   avec presse scientifique réputée (Nature, The Lancet). *(test 2026-06-17)*
+- **Compatibilité d'un paquet Python avec une version de Python** → API JSON de
+  PyPI *de la version précise* (`pypi.org/pypi/<paquet>/<version>/json`) :
+  `requires_python` et noms des wheels (`cp314`, `abi3`) du paquet ET de ses
+  dépendances compilées, puis les tickets du dépôt. Un `requires_python` sans
+  plafond ne prouve rien. *(recherche 2026-12-03)*
+- **Vitesse d'un LLM sur iGPU ou APU** → le tableau Vulkan de llama.cpp (GitHub,
+  discussion #10879, protocole `llama-bench` fixe) compare les puces entre elles ;
+  il ne donne ni la mémoire ni la date des lignes. *(recherche 2026-12-03)*
 
 ## Stratégie de requête
 *(Formulations, langues, opérateurs de recherche qui ont bien marché.)*
@@ -45,6 +53,10 @@ atteint le plafond, on consolide plutôt que d'empiler.
   en **Standard**, pas en Approfondi. Réserver la réfutation active aux **points
   réellement contestés** du sujet (ex. COVID : chronologie consensuelle, seul le
   *bilan chiffré* mérite la prudence). *(test 2026-06-17)*
+- **`deep-research`** coûte environ 4 fois une recherche Approfondi du skill
+  (520 k contre 128 k tokens au test du 2026-12-03) sans être plus fiable sur le
+  point décisif. Le réserver à un long rapport explicitement voulu par potiron rond.
+  *(test comparatif 2026-12-03)*
 
 ## Vérification
 *(Comment recouper ou réfuter efficacement une affirmation.)*
@@ -62,6 +74,10 @@ atteint le plafond, on consolide plutôt que d'empiler.
 - Quand une source secondaire **caractérise une source primaire** (« X est
   append-only »), relire la primaire : la caractérisation peut être fausse et
   servir l'argument de l'auteur. *(coffre, lint 2026-12-03)*
+- **Droit français** → lire l'article sur Légifrance (`loda/article_lc/LEGIARTI…`),
+  qui affiche « En vigueur depuis le… » ; ajouter `/AAAA-MM-JJ` à l'URL montre la
+  version alors en vigueur, pour démasquer une règle abrogée que des sites
+  recopient encore. *(recherche 2026-12-03)*
 
 ## Pièges & impasses
 *(Ce qui fait perdre du temps — à éviter la prochaine fois.)*
@@ -70,6 +86,10 @@ atteint le plafond, on consolide plutôt que d'empiler.
   un sujet à enjeu, ce réflexe pousse vers des blogs de vendeurs. L'économie porte
   sur le **nombre de requêtes**, pas sur la **qualité des sources**.
   *(test 2026-06-17)*
+- **Prix et stock** : ne jamais reprendre un prix d'extrait de moteur de recherche.
+  Lire la page du vendeur et dater le relevé. Au test comparatif du 2026-12-03,
+  deux recherches sur trois ont retenu un prix d'extrait (710 €, 703 $) que la
+  page démentait (799 €, épuisé). *(recherche 2026-12-03)*
 
 ## Restitution
 *(Ce qui rend un rapport vraiment utile selon le type de demande.)*
