@@ -34,6 +34,7 @@ atteint le plafond, on consolide plutôt que d'empiler.
 - **Vitesse d'un LLM sur iGPU ou APU** → le tableau Vulkan de llama.cpp (GitHub,
   discussion #10879, protocole `llama-bench` fixe) compare les puces entre elles ;
   il ne donne ni la mémoire ni la date des lignes. *(recherche 2026-12-03)*
+- **Fiabilité mesurée des agents IA** → **METR** (metr.org, horizon temporel à 50 %) ; vérifier la version de méthode en vigueur (Time Horizon 1.1 depuis 2026-01) avant de reprendre un chiffre. Les blogs d'éditeurs (Anthropic, OpenAI) sont primaires sur leurs pratiques, pas sur la fiabilité. *(recherche 2026-12-03)*
 
 ## Stratégie de requête
 *(Formulations, langues, opérateurs de recherche qui ont bien marché.)*
