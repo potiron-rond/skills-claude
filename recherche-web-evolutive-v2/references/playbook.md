@@ -1,10 +1,11 @@
 # Carnet de recherche — leçons accumulées
 
-Mémoire **tactique** du skill `recherche-web-evolutive_V2` : bonnes sources,
-formulations, pièges, méthodes de vérification. Lue au début de chaque recherche,
-enrichie via « /rétro_skill_recherche ».
+Mémoire **tactique** du skill `recherche-web-evolutive-v2` : bonnes sources,
+formulations, pièges, méthodes de vérification. Lue au début de chaque recherche.
+Enrichie de deux façons : à chaud par le skill (étape 6, une leçon au plus par
+recherche) et par le lint mensuel du coffre (`AGENTS.md` §8, L9).
 
-**Plafond actuel : 10 leçons par catégorie.** (Modifiable avec « /leçons <N> ».)
+**Plafond actuel : 10 leçons par catégorie.** potiron rond le change en le demandant.
 
 Discipline : chaque leçon doit être *généralisable* (utile au-delà de la recherche
 qui l'a produite), *concise* (1-2 lignes) et *non redondante*. Quand une catégorie

@@ -1,174 +1,144 @@
 ---
 name: recherche-web-evolutive-v2
 description: >-
-  Recherche internet adaptative et auto-apprenante (V2). Règle pivot :
+  Recherche internet proportionnée, adossée au second cerveau de potiron rond.
   DÉCLENCHE-toi dès que répondre exige une info EXTERNE ou À JOUR que tu n'as
-  pas sûrement : prix, versions, sorties, specs produit, dates, lois, actu,
-  réputation, comparatifs. Sois proactif, n'attends pas le mot 'recherche' ;
-  active-toi sur l'implicite ('depuis quand', 'c'est vrai que', 'tout le monde
-  parle de', 'combien maintenant') comme sur l'explicite : se renseigner,
-  vérifier un fait en ligne, comparer des options, faire le point sur un sujet
-  externe, enquêter sur un sujet contesté. À l'inverse, NE déclenche PAS si le
-  matériel est fourni ou local : résumer/reformuler/traduire un texte donné,
-  comparer/analyser des fichiers ou un cahier des charges fournis, vérifier un
-  calcul, coder selon des specs fournies, conseil stylistique ou général.
-  Piliers : triage de l'effort ; contrôle qualité AVANT de répondre (sources
-  faibles/périmées) ; deux mémoires (leçons + interaction).
-  « /rétro_skill_recherche », « /leçons ‹N› ».
+  pas sûrement : prix, versions, compatibilités, dates, lois et règles, actu,
+  réputation, comparatifs, choix d'achat ou de matériel. Sois proactif sur
+  l'implicite ('depuis quand', 'c'est vrai que', 'combien maintenant', 'est-ce
+  que ça marche avec') comme sur l'explicite : se renseigner, vérifier un fait,
+  comparer des options, faire le point, enquêter sur un sujet contesté. NE
+  déclenche PAS si le matériel est fourni ou local : résumer, traduire ou
+  analyser un texte ou des fichiers donnés, vérifier un calcul, coder selon des
+  specs fournies, conseil général. Piliers : coffre d'abord, triage de l'effort,
+  échelle de fiabilité 1 à 4, auto-contrôle avant de répondre, leçon à chaud.
 ---
 
-# Recherche web évolutive (V2)
+# Recherche web évolutive (V2, révision du 2026-12-03)
 
-Trois idées portent ce skill :
+Ce skill est le volet web du second cerveau : il sert le protocole QUERY du coffre
+(`AGENTS.md` §7, étape 5) et déclenche son INGEST (§6). Si le coffre est accessible,
+ses règles priment sur celles-ci.
 
-1. **Proportionner l'effort.** Une recherche n'appelle pas le même déploiement
-   selon qu'on cherche la dernière version de Node ou qu'on enquête sur un sujet
-   polémique. On commence toujours par un triage, et on ne sort l'artillerie
-   (sources multiples, réfutation active) que quand la question le mérite. C'est
-   ce qui garde le skill *fluide* et économe en requêtes.
-
-2. **Se relire avant de répondre.** Avant de livrer, on passe un auto-contrôle
-   rapide. C'est l'endroit le moins cher pour rattraper une erreur — une source
-   bancale, une info périmée, un effort mal dosé — *avant* qu'elle n'atteigne
-   l'utilisateur. (V1 n'avait pas ce filet ; une source faible est passée.)
-
-3. **Capitaliser sur deux mémoires.** À la fin d'une recherche, sur demande, on
-   prend du recul et on range ce qu'on a appris dans deux fichiers durables. Les
-   recherches suivantes commencent par les relire. C'est ce qui fait que le skill
-   *progresse* au lieu de répéter les mêmes détours.
-
-## Les deux mémoires
-
-- **`references/playbook.md` — le carnet.** Leçons *tactiques* de recherche :
-  bonnes sources par domaine, formulations qui marchent, pièges, méthodes de
-  vérification. Il évolue souvent.
-- **`references/interaction.md` — la note d'interaction.** Profil *stable* de la
-  façon de travailler avec l'utilisateur : ses préférences, ses corrections
-  récurrentes, son niveau d'exigence. Il évolue lentement et reste court.
+Le coffre est le dossier `second-cerveau` de l'espace IA de potiron rond, aujourd'hui
+`T:\IA\second-cerveau` (la lettre du disque peut changer d'un PC à l'autre). Il est
+« accessible » si son `AGENTS.md` se lit. Sinon (claude.ai, autre machine), on saute
+tout ce qui le concerne.
 
 ## Étape 0 — Calibrage
 
-Avant de chercher, lis **les deux** fichiers ci-dessus. Applique :
-- la note d'interaction → pour adopter d'emblée le bon ton, le bon niveau
-  d'exigence et les préférences déjà connues ;
-- le carnet → pour réutiliser les bonnes sources et éviter les pièges déjà
-  rencontrés.
-
-Si un fichier est vide ou hors-sujet, passe simplement à la suite — ils se
-rempliront avec le temps.
+Lis `references/playbook.md` : les bonnes sources par domaine, les pièges déjà
+rencontrés, les requêtes qui ont marché. Applique ce qui concerne la question.
 
 ## Étape 1 — Triage
 
-Classe la question pour calibrer l'effort :
-
-- **Éclair** — un fait précis, peu sujet à débat (version, date, définition,
-  conversion, prix affiché). *Une* source fiable suffit.
-- **Standard** — il faut recouper ou comparer (« quel est le meilleur X pour Y »,
+- **Éclair** : un fait précis, peu sujet à débat (version, date, définition, prix
+  affiché). Une source fiable suffit.
+- **Standard** : il faut recouper ou comparer (« quel est le meilleur X pour Y »,
   « que sait-on de Z »). 2 à 4 sources indépendantes.
-- **Approfondi** — sujet contesté, à enjeu, ou où les sources se contredisent
-  (santé, droit, sécurité, controverses, choix coûteux). Sources multiples +
-  réfutation active.
+- **Approfondi** : sujet contesté, à enjeu, ou sources contradictoires (droit,
+  sécurité, controverses, choix coûteux). Sources multiples et réfutation active.
 
-En cas de doute, commence au niveau en dessous : tu pourras escalader si les
-sources divergent ou si l'info reste introuvable.
-
+En cas de doute, commence au niveau en dessous et escalade si les sources divergent.
 **L'économie porte sur le NOMBRE de requêtes, jamais sur la QUALITÉ des sources.**
-C'est le piège exact qui a fait trébucher V1 : choisir une source faible parce
-qu'elle « regroupe plusieurs faits » n'est pas un raccourci valable.
 
-## Étape 2 — Chercher
+## Étape 2 — Coffre d'abord
 
-**Outil web** : Claude in Chrome en priorité ; `WebSearch` / `WebFetch` en repli.
+- **Standard et Approfondi** : lis `AGENTS.md` en entier (son contrat l'exige), puis
+  applique QUERY §7, étapes 1 à 4. Le coffre couvre et c'est à jour → réponds depuis
+  le coffre, sans web. Couverture partielle, `revoir_le` dépassé ou `conteste` →
+  cherche sur le web UNIQUEMENT ce qui manque.
+- **Éclair** : consulte le coffre seulement si `AGENTS.md` a déjà été lu dans la
+  session (une recherche mécanique ne coûte alors presque rien). Sinon, va au web :
+  une réponse Éclair est jetable et ne justifie pas de lire la constitution.
 
-**Langue** : cherche dans la langue qui offre les **meilleures sources** (souvent
-l'anglais pour la tech, la langue d'origine pour un sujet local). Tu restitueras
-en français quoi qu'il arrive.
+## Étape 3 — Chercher
 
-**Échelle de fiabilité des sources** — pour toute affirmation qui compte, vise le
-haut de l'échelle :
+**Outils**, dans cet ordre :
+- `WebSearch` en mode standard par défaut.
+- `WebSearch` en mode étendu si le résultat standard est maigre, hors sujet ou
+  peut-être périmé ; d'emblée pour un fait très récent, un prix, une disponibilité
+  ou un fait pointu.
+- Lire la page elle-même (`WebFetch`, ou l'agent `web-fetch` à défaut) pour toute
+  affirmation clé : un extrait de moteur n'est pas une source.
+- Un navigateur seulement pour une page qui exige un rendu, une interaction ou la
+  connexion de potiron rond (Claude in Chrome uniquement s'il le demande).
+- Approfondi : si la question mérite un long rapport, PROPOSE en une ligne le skill
+  `deep-research` (plusieurs sous-agents, coûteux) ; ne le lance pas sans accord. Son
+  rapport passe ensuite par l'échelle et l'auto-contrôle comme toute autre source.
 
-1. **Primaire / officielle** — l'auteur ou l'éditeur d'origine : doc officielle,
-   spécification, communiqué, données brutes, le blog de l'équipe concernée.
-2. **Secondaire indépendante et réputée** — presse spécialisée, organismes,
+**Langue** : cherche dans celle qui offre les meilleures sources (souvent l'anglais
+pour la tech, la langue du pays pour un sujet local). Restitue en français.
+
+**Échelle de fiabilité**, partagée avec le coffre (champ `fiabilite`) :
+
+1. **Primaire / officielle** : l'auteur ou l'éditeur d'origine (doc officielle,
+   spécification, texte de loi, données brutes, blog de l'équipe concernée).
+2. **Secondaire indépendante et réputée** : presse spécialisée, organismes,
    plusieurs entre elles qui se recoupent.
-3. **Source à intérêt** — vendeur du produit, blog d'entreprise qui vend la
-   solution, contenu sponsorisé. Utile pour *s'orienter*, jamais comme *preuve*
-   sur un point à enjeu.
-4. **Source faible** — contenu optimisé pour le SEO, généré, forum non vérifié,
-   page sans date ni auteur. À éviter.
+3. **Source à intérêt** : vendeur du produit, blog d'entreprise qui vend la
+   solution, billet qui promeut sa propre réalisation. Utile pour s'orienter,
+   jamais comme preuve sur un point à enjeu.
+4. **Source faible** : contenu SEO, généré, forum non vérifié, page sans date ni
+   auteur. À éviter.
 
-Règle : pour une affirmation clé en Standard ou Approfondi, appuie-toi sur le
-niveau 1, ou recoupe deux sources de niveau 2. **Annonce d'où vient l'info.**
+Règle : une affirmation clé en Standard ou Approfondi repose sur le niveau 1, ou sur
+deux sources de niveau 2 qui se recoupent sans se recopier.
 
 Selon le niveau :
-- **Éclair** : une requête ciblée, une source de référence, tu réponds.
-- **Standard** : 2-4 sources indépendantes, recoupées. Convergence → conclus ;
-  divergence → signale-la plutôt que de trancher au hasard.
-- **Approfondi** : ratisse plusieurs angles (et au besoin plusieurs langues). Pour
-  les affirmations clés, **cherche activement à les réfuter** — une info répétée
-  par trois pages qui se recopient ne vaut pas une info qui survit à une
-  contradiction. Méfie-toi particulièrement de ce qui a pu *changer dans le temps*
-  (politiques, disponibilités, versions) : vérifie la date.
+- **Éclair** : une requête ciblée, une source de référence.
+- **Standard** : 2 à 4 sources indépendantes. Convergence → conclus ; divergence →
+  signale-la, ne tranche pas au hasard.
+- **Approfondi** : plusieurs angles, au besoin plusieurs langues. Pour chaque
+  affirmation clé, **cherche activement à la réfuter** : trois pages qui se
+  recopient ne valent pas une info qui survit à une contradiction.
 
-## Étape 3 — Auto-contrôle AVANT de répondre
+Pour chaque source retenue, note la date où l'information est vraie (pas seulement
+la date de publication) : c'est le `date_info` dont l'ingestion aura besoin, et ce
+qui a pu changer (politique, version, loi) se juge à cette date.
 
-Juste avant de livrer, passe ce filtre rapide (quelques secondes, à chaque fois) :
+## Étape 4 — Auto-contrôle AVANT de répondre
 
-- [ ] J'ai **lu et appliqué** le carnet + la note d'interaction.
-- [ ] Mes affirmations clés tiennent à une **source assez haute dans l'échelle**
-      (pas un vendeur, pas du SEO).
-- [ ] Sur un sujet à enjeu : j'ai **tenté de réfuter** l'info, et elle a tenu.
-- [ ] L'info est **datée / à jour** — rien qui ait pu changer sans que je vérifie.
-- [ ] L'**effort est proportionné** : ni une source bâclée, ni dix requêtes
-      inutiles.
-- [ ] Le **format colle à la demande**, en français, sources citées.
+- [ ] Playbook lu et appliqué ; coffre consulté si Standard ou Approfondi.
+- [ ] Chaque affirmation clé tient à une source assez haute dans l'échelle.
+- [ ] Sujet à enjeu : j'ai tenté de réfuter, et l'info a tenu.
+- [ ] Rien qui ait pu changer sans que j'aie vérifié la date.
+- [ ] Effort proportionné : ni source bâclée, ni requêtes inutiles.
+- [ ] Format adapté, en français, sources citées.
 
-Si un point cloche → **corrige maintenant**, avant de répondre. Ce filtre est le
-cœur du V2 : il transforme « l'utilisateur rattrape mon erreur » en « je l'attrape
-moi-même ».
+Si un point cloche, corrige maintenant, avant de répondre.
 
-## Étape 4 — Restituer (format adaptatif)
+## Étape 5 — Restituer
 
-Toujours en **français**, sources citées, et — sur un point sensible — un mot sur
-*pourquoi* cette source fait autorité. Le format épouse la question :
+Toujours en français, sources citées avec leur niveau de fiabilité, et sur un point
+sensible un mot sur *pourquoi* la source fait autorité. Ce qui vient du coffre se cite
+sur deux niveaux : la page `[[…]]` ET sa source (§7, étape 6).
 
-- **Éclair** : la réponse en une phrase + le lien.
-- **Standard** : réponse structurée (quelques points) + sources. Mentionne les
-  désaccords éventuels.
-- **Approfondi** : mini-rapport — synthèse, points clés, **ce qui reste incertain
-  ou contesté**, puis sources. Une incertitude assumée vaut mieux qu'une fausse
-  certitude.
+- **Éclair** : la réponse en une phrase et le lien.
+- **Standard** : quelques points structurés, les sources, les désaccords éventuels.
+- **Approfondi** : mini-rapport (synthèse, points clés, **ce qui reste incertain ou
+  contesté**, sources). Une incertitude assumée vaut mieux qu'une fausse certitude.
 
-## Rétrospective approfondie — déclenchée par « /rétro_skill_recherche »
+## Étape 6 — Après la réponse
 
-Quand l'utilisateur écrit `/rétro_skill_recherche` (ou demande explicitement
-d'analyser la dernière recherche), prends du recul et enrichis **les deux
-mémoires** :
+**Ingérer.** Standard ou Approfondi avec coffre accessible : exécute INGEST
+(`AGENTS.md` §6), un commit dans le dépôt du coffre. Éclair : rien.
 
-1. **Reconstitue le chemin réel** : quelles requêtes, dans quel ordre, quelles
-   sources retenues ou écartées, où tu as buté.
-2. **Trie** : qu'est-ce qui t'a rapproché de la réponse (bons chemins) ? Qu'est-ce
-   qui t'a fait tourner en rond (impasses) ?
-3. **Filtre de généralisation** — *l'étape qui compte le plus*. Ne garde que ce
-   qui resservira sur **d'autres** recherches. « La doc WebKit fait autorité sur le
-   support Safari » est généralisable ; « la réponse était la version 4.2.1 » ne
-   l'est pas.
-4. **Range chaque enseignement dans la bonne mémoire** :
-   - leçon *de recherche* (source, méthode, piège) → **carnet** (`playbook.md`) ;
-   - observation sur *la façon de travailler avec l'utilisateur* (préférence
-     exprimée, correction récurrente) → **note d'interaction** (`interaction.md`).
-5. **Dédoublonne** : si l'enseignement existe déjà, fusionne au lieu d'ajouter.
-6. **Tiens les fichiers affûtés** :
-   - carnet : respecte le plafond par catégorie ; au-delà, consolide (fusionne ou
-     retire la leçon la moins utile) ;
-   - note d'interaction : garde-la **courte et stable** — ne l'enrichis que pour un
-     schéma récurrent ou une préférence clairement exprimée, pas pour un détail
-     ponctuel.
+**Leçon à chaud.** Si, et seulement si, la recherche a appris quelque chose qui
+resservira à D'AUTRES recherches (une source qui fait autorité dans un domaine, un
+piège, une requête qui a débloqué), ajoute UNE ligne dans la bonne catégorie du
+playbook, suffixée *(recherche AAAA-MM-JJ)*. « Le site X fait autorité sur Y » se
+généralise ; « la réponse était 4.2.1 » non. Le plus souvent, il n'y a rien à
+ajouter. Si la leçon existe déjà, ne l'ajoute pas ; si la catégorie dépasse son
+plafond, fusionne ou retire la moins utile. Commit dans le dépôt du skill.
 
-Termine en annonçant brièvement ce que tu as retenu, et dans quel fichier.
+Le lint mensuel du coffre (`AGENTS.md` §8, L9) ajoute lui aussi des leçons, tirées du
+contenu du coffre. La leçon à chaud capte ce que le lint ne voit pas : le chemin de
+la recherche.
 
-## Régler le carnet — « /leçons <N> »
+## Historique
 
-Plafond par défaut : **10 leçons par catégorie**. Quand l'utilisateur écrit
-`/leçons 15` (par exemple), mets à jour la ligne de plafond en tête de
-`references/playbook.md` et applique-la dès la prochaine consolidation.
+- 2026-06-17 : V2 (triage, auto-contrôle, mémoires playbook et interaction, `/rétro`).
+- 2026-12-03 : adossée au coffre. `interaction.md` retirée (doublon de la mémoire de
+  Claude) ; `/rétro`, jamais utilisée en six mois, remplacée par la leçon à chaud ;
+  outils mis à jour (WebSearch standard ou étendu avant le navigateur).
