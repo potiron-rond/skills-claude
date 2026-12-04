@@ -38,6 +38,7 @@ atteint le plafond, on consolide plutôt que d'empiler.
   il ne donne ni la mémoire ni la date des lignes. *(recherche 2026-12-03)*
 - **Fiabilité mesurée des agents IA** → **METR** (metr.org, horizon temporel à 50 %) ; vérifier la version de méthode en vigueur (Time Horizon 1.1 depuis 2026-01) avant de reprendre un chiffre. Les blogs d'éditeurs (Anthropic, OpenAI) sont primaires sur leurs pratiques, pas sur la fiabilité. *(recherche 2026-12-03)*
 - **Obsidian** → sources primaires : `obsidian.md/help` (aide) et `obsidian.md/changelog` (une note datée par version). Les annuaires de serveurs MCP (mcpservers.org, glama, lobehub) sont des catalogues sans vérification : niveau 4, pour trouver un dépôt, jamais comme preuve. *(recherche 2026-12-04)*
+- **Connectique d'un PC portable** → test **Notebookcheck** (section connectique), à recouper avec la fiche du constructeur. *(recherche 2026-12-04)*
 
 ## Stratégie de requête
 *(Formulations, langues, opérateurs de recherche qui ont bien marché.)*
@@ -96,10 +97,6 @@ atteint le plafond, on consolide plutôt que d'empiler.
   Lire la page du vendeur et dater le relevé. Au test comparatif du 2026-12-03,
   deux recherches sur trois ont retenu un prix d'extrait (710 €, 703 $) que la
   page démentait (799 €, épuisé). *(recherche 2026-12-03)*
-- **Port USB-C d'un portable** : ne jamais présumer qu'il sort la vidéo (DP Alt
-  Mode). Vérifier dans le test **Notebookcheck** (section connectique, citée mot pour
-  mot) ou la fiche du constructeur ; les pages support HP expirent souvent au fetch.
-  *(recherche 2026-12-04)*
 
 ## Restitution
 *(Ce qui rend un rapport vraiment utile selon le type de demande.)*
