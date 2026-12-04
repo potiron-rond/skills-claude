@@ -1,0 +1,12 @@
+# État local du serveur Kiwix (PID, journal) : propre à chaque machine
+recherche-kiwix/scripts/.state.json
+recherche-kiwix/scripts/kiwix-serve.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Gros fichiers qui n'ont rien à faire ici
+*.zim
+*.exe
+*.zip

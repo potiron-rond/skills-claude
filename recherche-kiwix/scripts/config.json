@@ -1,0 +1,6 @@
+{
+  "kiwix_serve": "T:\\wiki\\kiwix-tools\\kiwix-serve.exe",
+  "zim_dirs": ["T:\\wiki\\Data"],
+  "host": "127.0.0.1",
+  "port": 8090
+}
