@@ -52,6 +52,20 @@ En cas de doute, commence au niveau en dessous et escalade si les sources diverg
   session (une recherche mécanique ne coûte alors presque rien). Sinon, va au web :
   une réponse Éclair est jetable et ne justifie pas de lire la constitution.
 
+## Étape 2 bis — Kiwix pour le savoir stable
+
+Avant le web, aiguille selon la nature de la question :
+- **Savoir mouvant** (prix, actualité, versions, disponibilités, lois et règles
+  récentes, réputation actuelle) → directement à l'étape 3, sans Kiwix.
+- **Savoir stable** (notion, définition, histoire, sciences, technique établie,
+  biographie, géographie, œuvre) → appelle le skill `recherche-kiwix` (sources hors
+  ligne). Son verdict décide de la suite : **suffisant** → réponds sans web ;
+  **partiel** → cherche sur le web UNIQUEMENT le point manquant ; **insuffisant** ou
+  Kiwix indisponible → étape 3 normalement.
+
+Ce que Kiwix apporte passe par la même échelle de fiabilité (Wikipédia = niveau 2)
+et la même ingestion que le web, avec la date de l'instantané comme `date_info`.
+
 ## Étape 3 — Chercher
 
 **Outils**, dans cet ordre :
@@ -100,6 +114,7 @@ qui a pu changer (politique, version, loi) se juge à cette date.
 ## Étape 4 — Auto-contrôle AVANT de répondre
 
 - [ ] Playbook lu et appliqué ; coffre consulté si Standard ou Approfondi.
+- [ ] Savoir stable : Kiwix consulté avant le web ; savoir mouvant : Kiwix sauté.
 - [ ] Chaque affirmation clé tient à une source assez haute dans l'échelle.
 - [ ] Sujet à enjeu : j'ai tenté de réfuter, et l'info a tenu.
 - [ ] Rien qui ait pu changer sans que j'aie vérifié la date.
@@ -142,3 +157,5 @@ la recherche.
 - 2026-12-03 : adossée au coffre. `interaction.md` retirée (doublon de la mémoire de
   Claude) ; `/rétro`, jamais utilisée en six mois, remplacée par la leçon à chaud ;
   outils mis à jour (WebSearch standard ou étendu avant le navigateur).
+- 2026-12-04 : étape 2 bis, appel du skill `recherche-kiwix` (sources hors ligne)
+  pour le savoir stable avant le web ; le savoir mouvant va droit au web.
