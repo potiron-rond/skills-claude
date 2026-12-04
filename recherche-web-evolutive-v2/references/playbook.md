@@ -35,6 +35,7 @@ atteint le plafond, on consolide plutôt que d'empiler.
   discussion #10879, protocole `llama-bench` fixe) compare les puces entre elles ;
   il ne donne ni la mémoire ni la date des lignes. *(recherche 2026-12-03)*
 - **Fiabilité mesurée des agents IA** → **METR** (metr.org, horizon temporel à 50 %) ; vérifier la version de méthode en vigueur (Time Horizon 1.1 depuis 2026-01) avant de reprendre un chiffre. Les blogs d'éditeurs (Anthropic, OpenAI) sont primaires sur leurs pratiques, pas sur la fiabilité. *(recherche 2026-12-03)*
+- **Obsidian** → sources primaires : `obsidian.md/help` (aide) et `obsidian.md/changelog` (une note datée par version). Les annuaires de serveurs MCP (mcpservers.org, glama, lobehub) sont des catalogues sans vérification : niveau 4, pour trouver un dépôt, jamais comme preuve. *(recherche 2026-12-04)*
 
 ## Stratégie de requête
 *(Formulations, langues, opérateurs de recherche qui ont bien marché.)*
