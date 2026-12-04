@@ -96,6 +96,10 @@ atteint le plafond, on consolide plutôt que d'empiler.
   Lire la page du vendeur et dater le relevé. Au test comparatif du 2026-12-03,
   deux recherches sur trois ont retenu un prix d'extrait (710 €, 703 $) que la
   page démentait (799 €, épuisé). *(recherche 2026-12-03)*
+- **Port USB-C d'un portable** : ne jamais présumer qu'il sort la vidéo (DP Alt
+  Mode). Vérifier dans le test **Notebookcheck** (section connectique, citée mot pour
+  mot) ou la fiche du constructeur ; les pages support HP expirent souvent au fetch.
+  *(recherche 2026-12-04)*
 
 ## Restitution
 *(Ce qui rend un rapport vraiment utile selon le type de demande.)*
