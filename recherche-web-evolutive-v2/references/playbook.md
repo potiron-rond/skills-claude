@@ -79,6 +79,7 @@ atteint le plafond, on consolide plutôt que d'empiler.
   qui affiche « En vigueur depuis le… » ; ajouter `/AAAA-MM-JJ` à l'URL montre la
   version alors en vigueur, pour démasquer une règle abrogée que des sites
   recopient encore. *(recherche 2026-12-03)*
+- **Évaluer un skill ou un outil tiers** → lire son fichier réel (SKILL.md, code), pas seulement le README : sur obs-memory, le README donnait un chemin inexistant et un comportement contraire au SKILL.md. *(recherche 2026-12-04)*
 
 ## Pièges & impasses
 *(Ce qui fait perdre du temps — à éviter la prochaine fois.)*
