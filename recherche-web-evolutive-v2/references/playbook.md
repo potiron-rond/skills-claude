@@ -22,7 +22,9 @@ atteint le plafond, on consolide plutôt que d'empiler.
 - Un **billet qui promeut sa propre implémentation** (dépôt GitHub, newsletter),
   même gratuite et open source, est une source à intérêt (3), pas une secondaire
   indépendante (2). Juger la fiabilité à la lecture, jamais la reprendre d'une
-  estimation antérieure. *(coffre, lint 2026-12-03)*
+  estimation antérieure. *(coffre, lint 2026-12-03)* Le dépôt d'un outil (README,
+  SKILL.md, code) reste primaire (1) sur ce que fait l'outil, à intérêt (3) sur ce
+  qu'il vaut : le dire dans « ce que la source ne dit pas ». *(coffre, lint 2026-12-04)*
 - **Santé mondiale / épidémies / pandémie** → source primaire : **OMS**, avec ses
   relais officiels (ONU Info en français, OPS/PAHO au niveau régional). Recouper
   avec presse scientifique réputée (Nature, The Lancet). *(test 2026-06-17)*
@@ -42,6 +44,7 @@ atteint le plafond, on consolide plutôt que d'empiler.
 
 - Pour un fait technique daté (versions, EOL), **endoflife.date** donne dates de
   sortie et de fin de support de façon fiable et structurée. *(test 2026-06-17)*
+- **Activité d'un dépôt GitHub** → `api.github.com/repos/<proprio>/<depot>/commits?per_page=1` (champ `commit.author.date`) : la page HTML lue par WebFetch ne montre pas la date du dernier commit, et les étoiles ne disent rien de la maintenance. *(coffre, lint 2026-12-04)*
 - **Sujet international à restituer en français** : lancer en parallèle une requête
   en anglais (sources institutionnelles mondiales) et une en français (relais
   officiels francophones — ONU, gouvernements). La requête FR ramène souvent
